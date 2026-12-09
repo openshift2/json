@@ -10,6 +10,7 @@
 import gdb
 import gdb.printing
 
+WHAT IS THIS??
 
 class PrettyPrinterBuilder():
     '''decorator that accumulates pretty printers for types'''
